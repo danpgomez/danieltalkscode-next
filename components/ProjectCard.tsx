@@ -17,7 +17,7 @@ function ProjectCard({
     as: Heading = "h3",
 }: Props) {
     return (
-        <li className="relative flex flex-col gap-3 rounded-xl bg-gray-200 p-4 transition hover:bg-gray-300 has-focus-visible:outline-2 has-focus-visible:outline-offset-2">
+        <li className="relative flex flex-col gap-3 rounded-xl bg-white shadow-xl p-4 transition hover:bg-mist-300 has-focus-visible:outline-2 has-focus-visible:outline-offset-2">
             <Image 
                 src={thumbnail}
                 width={400}

@@ -19,7 +19,7 @@ function BlogPostCard({
     as: Heading = "h3",
 }: Props) {
     return (
-        <li className="relative flex flex-col gap-4 rounded-xl border border-gray-200 p-4">
+        <li className="relative flex flex-col gap-4 rounded-xl bg-white hover:bg-mist-300 shadow-xl p-4">
             {featuredImage && (
                 <Image 
                     src={featuredImage.src}

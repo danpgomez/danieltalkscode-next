@@ -16,7 +16,7 @@
 }
 
 .prose :not(pre) > code {
-  @apply rounded bg-gray-100 px-1.5 py-0.5 text-[0.9em];
+  @apply rounded bg-teal-100 px-1.5 py-0.5 text-[0.9em];
 }
 .prose :not(pre) > code::before,
 .prose :not(pre) > code::after {
